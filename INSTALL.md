@@ -8,6 +8,10 @@ On Debian/Ubuntu Linux, gflags can be installed using the following command:
 
     sudo apt-get install libgflags-dev
 
+On openSUSE Linux, gflags can be installed using the following command:
+
+    sudo zypper install gflags-devel
+
 On macOS, [Homebrew](https://brew.sh/) includes a formula for gflags:
 
     brew install gflags
