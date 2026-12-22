@@ -58,6 +58,10 @@ def gflags_sources(namespace = ["google", "gflags"]):
             "src/windows_port.cc",
             "src/windows_port.h",
         ],
+        "//:arm64_windows": [
+            "src/windows_port.cc",
+            "src/windows_port.h",
+        ],
         "//conditions:default": [],
     })
     return [hdrs, srcs]
@@ -82,6 +86,9 @@ def gflags_library(hdrs = [], srcs = [], threads = 1):
         "//:x64_windows": [
             "-DOS_WINDOWS",
         ],
+        "//:arm64_windows": [
+            "-DOS_WINDOWS",
+        ],
         "//conditions:default": [
             "-DHAVE_UNISTD_H",
             "-DHAVE_FNMATCH_H",
@@ -94,6 +101,7 @@ def gflags_library(hdrs = [], srcs = [], threads = 1):
             "//:android": [],
             "@platforms//os:qnx": [],
             "//:x64_windows": [],
+            "//:arm64_windows": [],
             "//conditions:default": ["-lpthread"],
         })
     else:

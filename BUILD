@@ -15,6 +15,11 @@ config_setting(
 )
 
 config_setting(
+    name = "arm64_windows",
+    values = {"cpu": "arm64_windows"},
+)
+
+config_setting(
     name = "android",
     values = {"crosstool_top": "//external:android/crosstool"},
 )
